@@ -4,6 +4,10 @@ OpenClaw can build a very capable agent. It can also hand a local model a 150K-t
 
 This repository is research into keeping the capable agent while removing repeated prompt computation. Emptying `SOUL.md`, hiding tools and throwing memory away would make the benchmark faster. It would also miss the point.
 
+## 16 December 2026 · Qwen4 on Strata at 144K
+
+After a real tool call, OpenClaw reported 144,034 cached tokens and 403 fresh ones. Strata reported the same split. Prompt processing took 522 ms and generation took another 25.11 s. [Read the client and engine trace](docs/findings/2026-12-16-strata-qwen4.md) · [Skeptikal Techie builds for AMD Strix Halo](https://github.com/LeoStehlik/Strata/releases/tag/skeptikal-techie-v0.2.32-gfx1151)
+
 ## The observed problem
 
 The first live test used:
@@ -100,6 +104,6 @@ The full sequence, promotion gates and stop conditions live in the [research pla
 
 ## Status
 
-Research only. No OpenClaw integration has been selected.
+The [December 16 test](docs/findings/2026-12-16-strata-qwen4.md) verified immediate reuse on the running single-slot OpenClaw route. Recovery after a model restart or another long conversation is a separate measurement.
 
 Persistent Qwen3.8 KV restoration is proven on Tiercel at 9K scale. The next gates are deterministic Agent Body assembly and a 100K-plus restore benchmark.
