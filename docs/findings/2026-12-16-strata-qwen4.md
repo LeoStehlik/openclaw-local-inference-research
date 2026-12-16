@@ -22,6 +22,22 @@ The first two calls used an authenticated API test from the OpenClaw host. A req
 
 In the last pair, OpenClaw recorded an execution request, its tool result and the final reply on the same local model. On the first call OpenClaw recorded 143,066 fresh input tokens and 969 generated tokens. On the second it recorded 403 fresh, 144,034 cached and 1,662 generated. Combined input equals the server total. The first call ran at 1,400 prompt tokens/s and included a reported 188 ms driver pause. The second reused 99.72% of its prompt. The 522 ms is engine prefill time. It excludes tool execution, client overhead, generation and delivery.
 
+## Seven consecutive warm calls
+
+We continued watching the same session through 162,447 tokens. The [sanitized counters for all eight calls](2026-12-16-strata-qwen4.csv) match at the client and engine on every row. The sequence includes the cold request described above, its immediate tool continuation and six more calls. No prompts or output token IDs from this live session are included.
+
+| Across calls 2–8 | Measured |
+| --- | ---: |
+| Input counted across the seven requests | 1,076,679 |
+| Reused / newly read | 1,063,756 / 12,923 |
+| Token-weighted reuse | **98.80%** |
+| Total prefill | 12.531 s |
+| Generated tokens | 6,237 |
+| Total generation | 94.561 s |
+| Aggregate decode | 66.0 tok/s |
+
+The total counts overlapping context repeatedly. The largest single input was 162,447 tokens. The first cold prefill alone took 102.192 seconds. The following seven prefills together took about one eighth as long. These are engine times, excluding user pauses and tool execution. One long session remained active throughout this window.
+
 ## Which build
 
 Strata v0.2.32, engine 0.1.81, Qwen4-35B-A3B Q8_0 and a BF16 engram table. Single pass, three-token MTP, one slot, 4,096-token chunks, INT8 KV, 262,144-token engine context, 2,048 MiB conversation cache, six prompt cache entries and message-boundary checkpoints. The client reserves headroom with a 245,760-token input limit. The serving wrapper adds a 1,024-token minimum for parking. All 10,240 experts fit.
