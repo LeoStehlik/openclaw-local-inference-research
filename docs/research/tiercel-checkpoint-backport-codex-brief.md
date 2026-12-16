@@ -15,7 +15,7 @@ Backport upstream llama.cpp commit `033df86b69ec1a333eb241f0c16325a4d43dcff5` fr
 ## Known environment
 
 - Tiercel deployment repo: `/home/less/qwen38-dflash2`
-- Deployment repo remote: `LeoStehlik/qwen3.8-27b-strix-halo-dflash2`
+- Deployment repo remote: `LeoStehlik/qwen-strix-halo`
 - Packaged runtime: `v0.8.0`, built from llama.cpp commit `629d2f7b45285e3f7556648c50c167159c532476`
 - Runtime source fork documented by the deployment: `Nathanw1014/llama.cpp`
 - Runtime source branch documented by the deployment: `strix-halo-vulkan`

@@ -60,7 +60,7 @@ Backporting merged llama.cpp PR [#26004](https://github.com/ggml-org/llama.cpp/p
 
 The remaining gate is direct 100K-plus measurement of snapshot size, restore latency and checkpoint-tail scaling.
 
-See [the controlled result](docs/research/tiercel-slot-checkpoint-backport-results.md), [the sanitized finding](docs/findings/2026-10-30-slot-checkpoint-backport.md) and [the Tiercel Qwen3.8 + DFlash2 implementation](https://github.com/LeoStehlik/qwen3.8-27b-strix-halo-dflash2).
+See [the controlled result](docs/research/tiercel-slot-checkpoint-backport-results.md), [the sanitized finding](docs/findings/2026-10-30-slot-checkpoint-backport.md) and [the Tiercel Qwen3.8 + DFlash2 implementation](https://github.com/LeoStehlik/qwen-strix-halo/tree/main/by-model/qwen3.8-27b/).
 
 ### C. Cloud hardware could compile the body
 

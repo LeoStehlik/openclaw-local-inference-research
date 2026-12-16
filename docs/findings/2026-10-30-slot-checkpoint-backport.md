@@ -26,6 +26,6 @@ The backend can now prefill a stable Agent Body once, save it, survive model pro
 
 ## Sources
 
-- [Tiercel Qwen3.8 + DFlash2 implementation and benchmarks](https://github.com/LeoStehlik/qwen3.8-27b-strix-halo-dflash2)
+- [Tiercel Qwen3.8 + DFlash2 implementation and benchmarks](https://github.com/LeoStehlik/qwen-strix-halo/tree/main/by-model/qwen3.8-27b/)
 - [Detailed controlled result](../research/tiercel-slot-checkpoint-backport-results.md)
 - [Upstream llama.cpp checkpoint persistence PR](https://github.com/ggml-org/llama.cpp/pull/26004)

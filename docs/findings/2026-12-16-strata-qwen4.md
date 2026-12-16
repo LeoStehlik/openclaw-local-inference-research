@@ -4,7 +4,7 @@
 
 The client counted **144,034 cached tokens and 403 fresh ones** after a real tool call. Strata independently logged the same split on the 144,437-token follow-up. The server spent 522 ms reading the remaining input. It then spent 25.11 s generating the answer. A cache hit made the next prompt cheap while the cost of the reply remained visible.
 
-[Download the Skeptikal Techie builds](https://github.com/LeoStehlik/Strata/releases/tag/skeptikal-techie-v0.2.32-gfx1151) · [Qwen4 launch profile](https://github.com/LeoStehlik/Strata/blob/skeptikal-techie-v0.2.32-gfx1151/tools/tiercel/release/qwen4-q8-bf16.json) · [Cold and warm benchmark evidence](https://github.com/LeoStehlik/qwen3.8-strix-halo/tree/main/experiments/strata-gfx1151-2026-12-16)
+[Download the Skeptikal Techie builds](https://github.com/LeoStehlik/Strata/releases/tag/skeptikal-techie-v0.2.32-gfx1151) · [Qwen4 launch profile](https://github.com/LeoStehlik/Strata/blob/skeptikal-techie-v0.2.32-gfx1151/tools/tiercel/release/qwen4-q8-bf16.json) · [Cold and warm benchmark evidence](https://github.com/LeoStehlik/qwen-strix-halo/tree/main/experiments/strata-gfx1151-2026-12-16)
 
 ## Counter reconciliation
 
